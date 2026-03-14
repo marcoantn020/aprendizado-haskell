@@ -1,0 +1,11 @@
+/               HomeR GET
+/add/#Int/#Int  AddR  GET
+/pagina1        Pagina1R GET POST
+
+/livro/listar           LivroListarR GET
+/livro/add              LivroAddR POST
+/livro/id/#LivroId      LivroR GET
+/livro/remove/#LivroId  LivroRemoveR POST
+/livro/alterar/#LivroId LivroAlterarR POST
+
+/vendas/dia/#Day        VendasDiaR GET

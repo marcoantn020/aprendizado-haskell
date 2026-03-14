@@ -1,0 +1,20 @@
+--tail [1,2,3]
+--head [1,2,3]
+--[1,2] ++ [4,2]
+--null [] | null [1,2,3]
+--last [1,2,5]
+--init [1,2,5]
+--length [1,2,3]
+--drop 3 [1,2,3,4]
+--lines "carro"
+--take 4 [1,2,3,6,8,9,2]
+--words "aprendendo haskell"
+--reverse [1,2,3,4]
+--repeat 2
+--replicate 2 "haskell"
+--cycle "haskell"
+--splitAt 2 "haskell"
+--and [True, False,True]
+--or [True, False,True]
+--zip [a,b] [3,4]
+--unzip [(a,3),(b,4)]

@@ -1,0 +1,3 @@
+--show "haskell" -> imprimir
+--putStr "Olaá mundo"
+--read "10" + 10 -> 20

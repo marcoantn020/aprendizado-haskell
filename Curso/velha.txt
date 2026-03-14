@@ -1,0 +1,1 @@
+[Jogador "carol" 0,Jogador "joao" 1,Jogador "marco" 2]

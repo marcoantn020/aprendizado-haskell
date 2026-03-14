@@ -1,0 +1,2 @@
+Aprendendo Haskell
+Haskel é legal

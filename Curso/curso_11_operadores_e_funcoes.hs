@@ -1,0 +1,34 @@
+--True && False
+--True || False
+--not True
+--div 3 2
+--mod 3 2
+--abs (-20)
+--2 > 2
+--2 < 2
+--2 == 2
+--2 >= 2
+--2 <= 2
+--2 /= 2
+
+import Data.Char
+--ord 'a' retorna o numero asc
+--chr 97 retorna a letra na tabela asc
+--isLower 'a'
+--isLower 'A'
+--isUpper 'A'
+--isUpper 'a'
+--toLower 'A'
+--toUpper 'a'
+--isDigite 1
+--isDigite 'a'
+--digitToInt "2"
+--intToDigit 2
+
+--exp 2 -> potencia
+--fromIntegral 10
+--log 10 -> logaritimo
+--sqrt 25 -> raiz quadrada
+--floor 3.8 -> arredonda para baixo
+--ceiling 3.8 -> arredonda para cima
+--round 3.8 -> arredonda
